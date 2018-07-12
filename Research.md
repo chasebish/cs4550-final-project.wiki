@@ -13,6 +13,7 @@ Solution Proposal:
 Data Source (external API):  
 
 1. Idea #3 
+
 Problem Statement: Online dating websites are very popular and they all suck. Matching with someone is nice, but it can be awkward to figure out what to do next.
 Target Audience: Single people above 18
 Solution Proposal: Users swipe right on recipes they want to make and THEN get to see profiles of people who also swiped right on those recipes. They can then chat and decide to make plans to meet up and shop and cook together. 
