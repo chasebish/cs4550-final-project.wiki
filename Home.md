@@ -9,3 +9,4 @@ I am a rising 3rd year Computer Science and Business undergraduate student.  I j
 
 
 1. Annie Nero:  
+I am a rising 3rd year Computer Science undergraduate student. I just finished my first co-op in June working at Venmo, where I worked as an Android engineer. Things I enjoy doing outside of the classroom include cooking, playing games, and powerlifting.
